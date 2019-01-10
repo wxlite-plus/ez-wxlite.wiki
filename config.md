@@ -33,7 +33,7 @@ module.exports = {
 };
 ```
 
-这个设置主要是配合[req](https://github.com/wxlite-plus/ez-wxlite/wiki/req.md)来使用，因为接口的调用都封装在其中。
+这个设置主要是配合[req](https://github.com/wxlite-plus/ez-wxlite/wiki/req)来使用，因为接口的调用都封装在其中。
 
 需要切换环境的时候，只需要在`client/config/index.js`对以下片段进行修改即可：
 

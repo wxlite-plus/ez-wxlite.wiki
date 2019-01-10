@@ -143,7 +143,7 @@ Page({
 
 以上，我们把一个url调用转换成了js api的调用，并且对接口进行的分类和抽象。
 
-这里还有一点，关于接口地址的管理，一般来说，接口都会有多套环境：local（本地）、dev（开发）、pre（预发）、release（生产）。如果是上面这种方式的话，在需要切换环境的时候，我们就需要对url进行修改，接口多的话这必定是一件体力活，所以，为了方便切换，配合[config](https://github.com/wxlite-plus/ez-wxlite/wiki/config.md)的使用，我们将接口地址进行管理，打开`client/config/apiUrlTable.js`：
+这里还有一点，关于接口地址的管理，一般来说，接口都会有多套环境：local（本地）、dev（开发）、pre（预发）、release（生产）。如果是上面这种方式的话，在需要切换环境的时候，我们就需要对url进行修改，接口多的话这必定是一件体力活，所以，为了方便切换，配合[config](https://github.com/wxlite-plus/ez-wxlite/wiki/config)的使用，我们将接口地址进行管理，打开`client/config/apiUrlTable.js`：
 
 ```javascript
 module.exports = {

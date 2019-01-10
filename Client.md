@@ -1,8 +1,8 @@
 client部分是框架的核心，设计上分为：
 
-* [req](https://github.com/wxlite-plus/ez-wxlite/wiki/req.md)：网络请求；
-* [router](https://github.com/wxlite-plus/ez-wxlite/wiki/router.md)：路由；
-* [config](https://github.com/wxlite-plus/ez-wxlite/wiki/config.md)：配置信息；
+* [req](https://github.com/wxlite-plus/ez-wxlite/wiki/req)：网络请求；
+* [router](https://github.com/wxlite-plus/ez-wxlite/wiki/router)：路由；
+* [config](https://github.com/wxlite-plus/ez-wxlite/wiki/config)：配置信息；
 * utils：工具集，用于存放一些通用的公共方法。
 
 ## 使用
