@@ -1,7 +1,7 @@
 - [Home](https://github.com/wxlite-plus/ez-wxlite/wiki)
 - [Client](https://github.com/wxlite-plus/ez-wxlite/wiki/Client)
   - [req](https://github.com/wxlite-plus/mp-req)
-  - [router](https://github.com/wxlite-plus/ez-wxlite/wiki/router)
+  - [router](https://github.com/wxlite-plus/mp-router)
   - [config](https://github.com/wxlite-plus/ez-wxlite/wiki/config)
   - [utils](https://github.com/wxlite-plus/ez-wxlite/wiki/utils)
   - [wxs](https://github.com/wxlite-plus/ez-wxlite/wiki/wxs)
